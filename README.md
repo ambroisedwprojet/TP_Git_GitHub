@@ -22,3 +22,5 @@ Pour récupérer le projet :
 Il n'y a pas d'interpréteur fourni. Pour « exécuter » un algorithme, on le déroule
 à la main sur un jeu d'essai, ou on le recopie dans un logiciel de pseudo-code
 (AlgoBox, PSeInt) en adaptant les mots-clés.
+
+Modification faite par Ambroise Denduang Wolber (copie clonée).
