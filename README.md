@@ -7,6 +7,7 @@ Les algorithmes du dossier `src/` servent de matière à versionner.
 
 - `src/maximum.algo` : plus grande valeur d'un tableau d'entiers.
 - `src/moyenne.algo` : moyenne de N notes saisies au clavier.
+- `src/tri_bulles.algo` : tri à bulles d'un tableau, avec arrêt anticipé.
 
 ## Ouvrir et exécuter les fichiers .algo
 
