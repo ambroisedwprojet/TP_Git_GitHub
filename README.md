@@ -24,3 +24,4 @@ Il n'y a pas d'interpréteur fourni. Pour « exécuter » un algorithme, on le d
 (AlgoBox, PSeInt) en adaptant les mots-clés.
 
 Dernière mise à jour depuis le poste principal.
+Modification faite par Ambroise Denduang Wolber (copie clonée).
